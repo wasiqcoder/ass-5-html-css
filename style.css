@@ -1,0 +1,17 @@
+div{
+    background-color: lightgrey;
+    color: white;
+    width: 400px;
+    height: 350px;
+}
+
+body{
+    background-color:aqua;
+}
+
+button{
+    background-color: lightskyblue;
+    color: black;
+    width: 250px;
+    height: 32px;
+}
